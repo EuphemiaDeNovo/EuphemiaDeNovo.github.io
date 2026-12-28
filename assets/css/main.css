@@ -2414,12 +2414,6 @@ input, select, textarea {
 				width: 100%;
 			}
 
-		.image.cover img {
-			width: 13em;
-			max-width: 100%;
-			height: auto;
-		}
-
 /* List */
 
 	ol {
