@@ -1,82 +1,54 @@
-<!DOCTYPE HTML>
-<!--
-	Stellar by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
+<!DOCTYPE html>
+<html lang="en">
 	<head>
-		<title>Euphemia's Newsletter Subscription</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<title>Newsletter | Euphemia De Novo</title>
+		<meta name="description" content="Subscribe to the Euphemia De Novo newsletter." />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" href="images/raven.png" />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&amp;family=Shrikhand&amp;display=swap" />
+		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+		<link rel="stylesheet" href="assets/css/site.css" />
 	</head>
-	<body class="is-preload">
+	<body>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-					<header id="header">
-						<h1>Subscribe</h1>
-						<p>Give your name and email to subscribe to Euphemia's Newsletter</p>
-					</header>
-
-				<!-- Main -->
-					<section id="content" class="main">
-						<p style="text-align: center;">
-						<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScMIf1VVdNI6JP4x1tRSZ6R-NHqeVrbdiuUA_dNNPcpWAlYJg
-							/viewform?embedded=true" width="640" height="584" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe></p>
-					</section>
-				<!-- Footer -->
-					<footer id="footer">
-
-						<section>
-							<h2>Connect With Me</h2>
-							<dl class="alt">
-								<dt>Email</dt>
-								<dd>euphemiadenovo@gmail.com</a></dd>
-							</dl>
-							<ul class="icons">
-								<li><a href="https://www.tiktok.com/@euphemia.de.novo.author?_t=8mxYqNerilK&_r=1" class="icon brands fa-tiktok alt"><span class="label">TikTok</span></a></li>
-								<li><a href="https://www.instagram.com/euphemia_de_novo_author?igsh=MXU5ZHJuOXk0cWNm&utm_source=qr" class="icon brands fa-instagram alt"><span class="label">Instagram</span></a></li>
-
-							</ul>
-						</section>
-						<p class="copyright">&copy; Untitled. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-					</footer>
-
+		<nav class="nav">
+			<div class="wrap">
+				<a class="home" href="index.html"><img src="images/raven.png" alt="Euphemia De Novo home" /></a>
+				<ul>
+					<li><a href="index.html#books">Books</a></li>
+					<li><a href="index.html#about">About</a></li>
+					<li><a href="index.html#newsletter">Newsletter</a></li>
+				</ul>
 			</div>
-		
-		<!--
-			<form name="gform" id="gform" enctype="text/plain" action="https://docs.google.com/forms/d/e/1FAIpQLScMIf1VVdNI6JP4x1tRSZ6R-NHqeVrbdiuUA_dNNPcpWAlYJg/formResponse?" target="hidden_iframe" onsubmit="submitted=true;">
-  				Name:<br>
- 				<input type="text" name="entry.2005620554" id="entry.2005620554"><br>
-  				Email:<br>
-  				<input type="text" name="entry.1045781291" id="entry.1045781291">
- 	 			<input type="submit" value="Submit">
-			</form>
-		-->
-		
-			<iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted) {}"></iframe>
-			<script src="assets/js/jquery.min.js"></script>
-			<script type="text/javascript">var submitted=false;</script>
-			<script type="text/javascript">
-			$('#gform').on('submit', function(e) {
- 	 			$('#gform *').fadeOut(2000);
-  				$('#gform').prepend('Your submission has been processed...');
-  				});
-			</script>
+		</nav>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+		<header class="top gingham scallop">
+			<div class="wrap">
+				<h1 class="page-title">Subscribe</h1>
+			</div>
+		</header>
+
+		<main class="section">
+			<div class="wrap">
+				<div class="panel">
+					<p>Give your name and email to subscribe to Euphemia's Newsletter</p>
+					<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScMIf1VVdNI6JP4x1tRSZ6R-NHqeVrbdiuUA_dNNPcpWAlYJg/viewform?embedded=true" title="Newsletter sign-up form">Loading…</iframe>
+				</div>
+			</div>
+		</main>
+
+		<footer class="footer">
+			<div class="wrap">
+				<h2>Connect With Me</h2>
+				<p><a href="mailto:euphemiadenovo@gmail.com">euphemiadenovo@gmail.com</a></p>
+				<ul class="icons">
+					<li><a href="https://www.tiktok.com/@euphemia.de.novo.author"><i class="fab fa-tiktok" aria-hidden="true"></i><span class="label">TikTok</span></a></li>
+					<li><a href="https://www.instagram.com/euphemia_de_novo_author"><i class="fab fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a></li>
+				</ul>
+				<small>&copy; Euphemia De Novo</small>
+			</div>
+		</footer>
 
 	</body>
 </html>
